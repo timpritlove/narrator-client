@@ -6,7 +6,7 @@ final class SettingsStore: @unchecked Sendable {
     private nonisolated(unsafe) let defaults: UserDefaults?
 
     private init() {
-        defaults = UserDefaults(suiteName: "group.com.timpritlove.NarratorClient")
+        defaults = UserDefaults(suiteName: "group.me.metaebene.narrator")
     }
 
     var serverURL: URL? {

@@ -7,7 +7,7 @@ enum KeychainError: Error {
 }
 
 enum KeychainHelper {
-    private static let accessGroup = "group.com.timpritlove.NarratorClient"
+    private static let accessGroup = "group.me.metaebene.narrator"
 
     static func save(key: String, data: Data) throws {
         delete(key: key)

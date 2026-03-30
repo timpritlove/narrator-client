@@ -5,7 +5,7 @@ enum ServerConfig {
         #if DEBUG
         URL(string: "http://localhost:4040")!
         #else
-        URL(string: "https://example.com")!
+        URL(string: "https://narrator.metaebene.me")!
         #endif
     }()
 
